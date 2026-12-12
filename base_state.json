@@ -1,0 +1,13 @@
+{
+ "checked_at": "2026-12-12T10:37:38.780230+00:00",
+ "result": "inputs unchanged",
+ "built": "2026-12-11T20:13:35.433667+00:00",
+ "inputs": {
+  "build_version": 1,
+  "week": 14,
+  "nflverse_team_weeks": 388,
+  "values": "2026-12-11",
+  "ecr": "2026-12-11",
+  "feed_through": 13
+ }
+}
