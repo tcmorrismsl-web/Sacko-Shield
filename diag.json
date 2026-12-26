@@ -1,0 +1,473 @@
+{
+ "started_at": "2026-12-26T06:48:37Z",
+ "sources": {
+  "nflverse_games": {
+   "url": "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv",
+   "status": 200,
+   "bytes": 2197345,
+   "ms": 194
+  },
+  "sleeper_state": {
+   "url": "https://api.sleeper.app/v1/state/nfl",
+   "status": 200,
+   "bytes": 214,
+   "ms": 77
+  },
+  "sleeper_proj_QB": {
+   "url": "https://api.sleeper.app/projections/nfl/2026/16?season_type=regular&position%5B%5D=QB&order_by=pts_ppr",
+   "status": 200,
+   "bytes": 221070,
+   "ms": 275,
+   "kept": 33
+  },
+  "sleeper_proj_RB": {
+   "url": "https://api.sleeper.app/projections/nfl/2026/16?season_type=regular&position%5B%5D=RB&order_by=pts_ppr",
+   "status": 200,
+   "bytes": 488266,
+   "ms": 254,
+   "kept": 116
+  },
+  "sleeper_proj_WR": {
+   "url": "https://api.sleeper.app/projections/nfl/2026/16?season_type=regular&position%5B%5D=WR&order_by=pts_ppr",
+   "status": 200,
+   "bytes": 853443,
+   "ms": 254,
+   "kept": 158
+  },
+  "sleeper_proj_TE": {
+   "url": "https://api.sleeper.app/projections/nfl/2026/16?season_type=regular&position%5B%5D=TE&order_by=pts_ppr",
+   "status": 200,
+   "bytes": 416960,
+   "ms": 228,
+   "kept": 114
+  },
+  "sleeper_proj_K": {
+   "url": "https://api.sleeper.app/projections/nfl/2026/16?season_type=regular&position%5B%5D=K&order_by=pts_ppr",
+   "status": 200,
+   "bytes": 100176,
+   "ms": 171,
+   "kept": 32
+  },
+  "sleeper_trending_add": {
+   "url": "https://api.sleeper.app/v1/players/nfl/trending/add?lookback_hours=24&limit=40",
+   "status": 200,
+   "bytes": 1416,
+   "ms": 72
+  },
+  "sleeper_trending_drop": {
+   "url": "https://api.sleeper.app/v1/players/nfl/trending/drop?lookback_hours=24&limit=40",
+   "status": 200,
+   "bytes": 1424,
+   "ms": 27
+  },
+  "weather_ATL": {
+   "url": "https://api.open-meteo.com/v1/forecast?latitude=33.7554&longitude=-84.4008&timezone=UTC&hourly=temperature_2m%2Cprecipitation%2Cprecipitation_probability%2Cwind_speed_10m%2Cwind_gusts_10m%2Csnowfall&wind_speed_unit=mph&temperature_unit=fahrenheit&precipitation_unit=inch&start_date=2026-12-27&end_date=2026-12-27",
+   "status": 200,
+   "bytes": 1616,
+   "ms": 73
+  },
+  "weather_BAL": {
+   "url": "https://api.open-meteo.com/v1/forecast?latitude=39.278&longitude=-76.6227&timezone=UTC&hourly=temperature_2m%2Cprecipitation%2Cprecipitation_probability%2Cwind_speed_10m%2Cwind_gusts_10m%2Csnowfall&wind_speed_unit=mph&temperature_unit=fahrenheit&precipitation_unit=inch&start_date=2026-12-27&end_date=2026-12-27",
+   "status": 200,
+   "bytes": 1601,
+   "ms": 70
+  },
+  "weather_IND": {
+   "url": "https://api.open-meteo.com/v1/forecast?latitude=39.7601&longitude=-86.1639&timezone=UTC&hourly=temperature_2m%2Cprecipitation%2Cprecipitation_probability%2Cwind_speed_10m%2Cwind_gusts_10m%2Csnowfall&wind_speed_unit=mph&temperature_unit=fahrenheit&precipitation_unit=inch&start_date=2026-12-26&end_date=2026-12-27",
+   "status": 200,
+   "bytes": 2750,
+   "ms": 89
+  },
+  "weather_MIA": {
+   "url": "https://api.open-meteo.com/v1/forecast?latitude=25.958&longitude=-80.2389&timezone=UTC&hourly=temperature_2m%2Cprecipitation%2Cprecipitation_probability%2Cwind_speed_10m%2Cwind_gusts_10m%2Csnowfall&wind_speed_unit=mph&temperature_unit=fahrenheit&precipitation_unit=inch&start_date=2026-12-27&end_date=2026-12-27",
+   "status": 200,
+   "bytes": 1606,
+   "ms": 42
+  },
+  "weather_NYJ": {
+   "url": "https://api.open-meteo.com/v1/forecast?latitude=40.8135&longitude=-74.0745&timezone=UTC&hourly=temperature_2m%2Cprecipitation%2Cprecipitation_probability%2Cwind_speed_10m%2Cwind_gusts_10m%2Csnowfall&wind_speed_unit=mph&temperature_unit=fahrenheit&precipitation_unit=inch&start_date=2026-12-27&end_date=2026-12-27",
+   "status": 200,
+   "bytes": 1596,
+   "ms": 76
+  },
+  "weather_PIT": {
+   "url": "https://api.open-meteo.com/v1/forecast?latitude=40.4468&longitude=-80.0158&timezone=UTC&hourly=temperature_2m%2Cprecipitation%2Cprecipitation_probability%2Cwind_speed_10m%2Cwind_gusts_10m%2Csnowfall&wind_speed_unit=mph&temperature_unit=fahrenheit&precipitation_unit=inch&start_date=2026-12-27&end_date=2026-12-27",
+   "status": 200,
+   "bytes": 1599,
+   "ms": 46
+  },
+  "weather_KC": {
+   "url": "https://api.open-meteo.com/v1/forecast?latitude=39.0489&longitude=-94.4839&timezone=UTC&hourly=temperature_2m%2Cprecipitation%2Cprecipitation_probability%2Cwind_speed_10m%2Cwind_gusts_10m%2Csnowfall&wind_speed_unit=mph&temperature_unit=fahrenheit&precipitation_unit=inch&start_date=2026-12-27&end_date=2026-12-28",
+   "status": 200,
+   "bytes": 2734,
+   "ms": 71
+  },
+  "weather_DAL": {
+   "url": "https://api.open-meteo.com/v1/forecast?latitude=32.7473&longitude=-97.0945&timezone=UTC&hourly=temperature_2m%2Cprecipitation%2Cprecipitation_probability%2Cwind_speed_10m%2Cwind_gusts_10m%2Csnowfall&wind_speed_unit=mph&temperature_unit=fahrenheit&precipitation_unit=inch&start_date=2026-12-28&end_date=2026-12-28",
+   "status": 200,
+   "bytes": 1604,
+   "ms": 43
+  },
+  "fp_weekly": {
+   "url": "https://raw.githubusercontent.com/dynastyprocess/data/master/files/fp_latest_weekly.csv",
+   "status": 200,
+   "bytes": 380067,
+   "ms": 142
+  },
+  "id_map": {
+   "url": "https://raw.githubusercontent.com/dynastyprocess/data/master/files/db_playerids.csv",
+   "status": 200,
+   "bytes": 2648482,
+   "ms": 50
+  },
+  "nflverse_injuries": {
+   "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
+   "status": 200,
+   "bytes": 594851,
+   "ms": 165
+  },
+  "sleeper_stats_w15_QB": {
+   "url": "https://api.sleeper.app/stats/nfl/2026/15?season_type=regular&position%5B%5D=QB&order_by=pts_ppr",
+   "status": 200,
+   "bytes": 95511,
+   "ms": 270
+  },
+  "sleeper_stats_w15_RB": {
+   "url": "https://api.sleeper.app/stats/nfl/2026/15?season_type=regular&position%5B%5D=RB&order_by=pts_ppr",
+   "status": 200,
+   "bytes": 184352,
+   "ms": 181
+  },
+  "sleeper_stats_w15_WR": {
+   "url": "https://api.sleeper.app/stats/nfl/2026/15?season_type=regular&position%5B%5D=WR&order_by=pts_ppr",
+   "status": 200,
+   "bytes": 280144,
+   "ms": 225
+  },
+  "sleeper_stats_w15_TE": {
+   "url": "https://api.sleeper.app/stats/nfl/2026/15?season_type=regular&position%5B%5D=TE&order_by=pts_ppr",
+   "status": 200,
+   "bytes": 166533,
+   "ms": 170
+  },
+  "sleeper_stats_w15_K": {
+   "url": "https://api.sleeper.app/stats/nfl/2026/15?season_type=regular&position%5B%5D=K&order_by=pts_ppr",
+   "status": 200,
+   "bytes": 35706,
+   "ms": 177
+  },
+  "sleeper_stats_w16_QB": {
+   "url": "https://api.sleeper.app/stats/nfl/2026/16?season_type=regular&position%5B%5D=QB&order_by=pts_ppr",
+   "status": 200,
+   "bytes": 21944,
+   "ms": 133
+  },
+  "sleeper_stats_w16_RB": {
+   "url": "https://api.sleeper.app/stats/nfl/2026/16?season_type=regular&position%5B%5D=RB&order_by=pts_ppr",
+   "status": 200,
+   "bytes": 42011,
+   "ms": 162
+  },
+  "sleeper_stats_w16_WR": {
+   "url": "https://api.sleeper.app/stats/nfl/2026/16?season_type=regular&position%5B%5D=WR&order_by=pts_ppr",
+   "status": 200,
+   "bytes": 68809,
+   "ms": 155
+  },
+  "sleeper_stats_w16_TE": {
+   "url": "https://api.sleeper.app/stats/nfl/2026/16?season_type=regular&position%5B%5D=TE&order_by=pts_ppr",
+   "status": 200,
+   "bytes": 40657,
+   "ms": 123
+  },
+  "sleeper_stats_w16_K": {
+   "url": "https://api.sleeper.app/stats/nfl/2026/16?season_type=regular&position%5B%5D=K&order_by=pts_ppr",
+   "status": 200,
+   "bytes": 9457,
+   "ms": 142
+  }
+ },
+ "season": 2026,
+ "week_games_csv": 16,
+ "due": true,
+ "interval_min": 120,
+ "reason": "quiet",
+ "week_sleeper": 16,
+ "sleeper_projection_keys": [
+  "category",
+  "company",
+  "date",
+  "game_id",
+  "last_modified",
+  "opponent",
+  "player",
+  "player_id",
+  "season",
+  "season_type",
+  "sport",
+  "stats",
+  "status",
+  "team",
+  "updated_at",
+  "week",
+  "week_shard"
+ ],
+ "sleeper_projection_player_keys": [
+  "fantasy_positions",
+  "first_name",
+  "injury_body_part",
+  "injury_notes",
+  "injury_start_date",
+  "injury_status",
+  "last_name",
+  "metadata",
+  "news_updated",
+  "position",
+  "team",
+  "team_abbr",
+  "team_changed_at",
+  "years_exp"
+ ],
+ "status_fields_seen": [
+  "injury_body_part",
+  "injury_notes",
+  "injury_status",
+  "news_updated"
+ ],
+ "fp_weekly_coverage": {
+  "rows": 1097,
+  "with_opponent": 1090,
+  "match_this_week": 1090,
+  "covers_week": true,
+  "scrape_date": "2026-12-25",
+  "unmapped": 17
+ },
+ "practice_report": {
+  "rows_this_week": 339,
+  "matched": 283
+ },
+ "cors": {
+  "sleeper": {
+   "status": 200,
+   "acao": "*",
+   "acac": "true"
+  },
+  "espn_fantasy": {
+   "status": 404,
+   "acao": "https://tcmorrismsl-web.github.io",
+   "acac": "true"
+  },
+  "raw_github": {
+   "status": 200,
+   "acao": "*",
+   "acac": null
+  }
+ },
+ "stats_keys_seen": [
+  "anytime_tds",
+  "bonus_fd_qb",
+  "bonus_fd_rb",
+  "bonus_fd_te",
+  "bonus_fd_wr",
+  "bonus_pass_cmp_25",
+  "bonus_pass_yd_300",
+  "bonus_rec_rb",
+  "bonus_rec_te",
+  "bonus_rec_wr",
+  "bonus_rec_yd_100",
+  "bonus_rush_att_20",
+  "bonus_rush_rec_yd_100",
+  "bonus_rush_td_qb",
+  "bonus_rush_yd_100",
+  "cmp_pct",
+  "def_snp",
+  "fg_blkd",
+  "fga",
+  "fgm",
+  "fgm_20_29",
+  "fgm_30_39",
+  "fgm_40_49",
+  "fgm_50_59",
+  "fgm_50p",
+  "fgm_lng",
+  "fgm_pct",
+  "fgm_yds",
+  "fgm_yds_over_30",
+  "fgmiss",
+  "fgmiss_20_29",
+  "fgmiss_30_39",
+  "fgmiss_40_49",
+  "fgmiss_50_59",
+  "fgmiss_50p",
+  "fgmiss_60p",
+  "first_td",
+  "fum",
+  "fum_lost",
+  "gms_active",
+  "gp",
+  "gs",
+  "h1_pass_yd",
+  "h1_rec_yd",
+  "h1_rush_yd",
+  "idp_ff",
+  "idp_int",
+  "idp_int_ret_yd",
+  "idp_pass_def",
+  "idp_tkl",
+  "idp_tkl_ast",
+  "idp_tkl_solo",
+  "kick_pts",
+  "kr",
+  "kr_lng",
+  "kr_yd",
+  "kr_ypa",
+  "off_snp",
+  "pass_2pt",
+  "pass_air_yd",
+  "pass_att",
+  "pass_cmp",
+  "pass_cmp_40p",
+  "pass_fd",
+  "pass_inc",
+  "pass_int",
+  "pass_int_td",
+  "pass_lng",
+  "pass_rtg",
+  "pass_rush_yd",
+  "pass_rz_att",
+  "pass_sack",
+  "pass_sack_yds",
+  "pass_td",
+  "pass_td_40p",
+  "pass_td_50p",
+  "pass_td_lng",
+  "pass_yd",
+  "pass_ypa",
+  "pass_ypc",
+  "penalty",
+  "penalty_yd",
+  "pos_rank_half_ppr",
+  "pos_rank_ppr",
+  "pos_rank_std",
+  "pr",
+  "pr_lng",
+  "pr_yd",
+  "pr_ypa",
+  "pts_half_ppr",
+  "pts_idp",
+  "pts_ppr",
+  "pts_std",
+  "q1_pass_yd",
+  "q1_rec_yd",
+  "q1_rush_yd",
+  "rec",
+  "rec_0_4",
+  "rec_10_19",
+  "rec_20_29",
+  "rec_2pt",
+  "rec_30_39",
+  "rec_40p",
+  "rec_5_9",
+  "rec_air_yd",
+  "rec_drop",
+  "rec_fd",
+  "rec_lng",
+  "rec_rz_tgt",
+  "rec_td",
+  "rec_td_40p",
+  "rec_td_50p",
+  "rec_td_lng",
+  "rec_tgt",
+  "rec_yar",
+  "rec_yd",
+  "rec_ypr",
+  "rec_ypt",
+  "rush_2pt",
+  "rush_40p",
+  "rush_att",
+  "rush_btkl",
+  "rush_fd",
+  "rush_lng",
+  "rush_rec_yd",
+  "rush_rz_att",
+  "rush_td",
+  "rush_td_40p",
+  "rush_td_50p",
+  "rush_td_lng",
+  "rush_tkl_loss",
+  "rush_tkl_loss_yd",
+  "rush_yac",
+  "rush_yd",
+  "rush_ypa",
+  "st_ff",
+  "st_fum_rec",
+  "st_snp",
+  "st_tkl_solo",
+  "tm_def_snp",
+  "tm_off_snp",
+  "tm_st_snp",
+  "xpa",
+  "xpm",
+  "xpmiss"
+ ],
+ "stats": {
+  "complete_weeks": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15
+  ],
+  "fetched": [
+   15,
+   16
+  ],
+  "rows": {
+   "1": 458,
+   "2": 458,
+   "3": 456,
+   "4": 444,
+   "5": 423,
+   "6": 397,
+   "7": 392,
+   "8": 400,
+   "9": 425,
+   "10": 404,
+   "11": 368,
+   "12": 451,
+   "13": 402,
+   "14": 426,
+   "15": 456,
+   "16": 108
+  },
+  "partial_week_teams": [
+   "BUF",
+   "CHI",
+   "DEN",
+   "GB",
+   "HOU",
+   "LAR",
+   "PHI",
+   "SEA"
+  ]
+ },
+ "published": true,
+ "counts": {
+  "proj": 453,
+  "status": 492,
+  "weather_teams": 24,
+  "experts": 576,
+  "trending_add": 40,
+  "stats_weeks": 16
+ }
+}
